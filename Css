@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Astronomy World</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #000428, #004e92);
+            color: white;
+        }
+
+        header {
+            background-color: black;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        nav {
+            background-color: #111;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #00ccff;
+            margin: 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        .card {
+            background-color: rgba(0,0,0,0.6);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: black;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌠 Astronomy World</h1>
+    <p>Exploring the Universe Beyond Earth</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#planets">Planets</a>
+    <a href="#stars">Stars</a>
+    <a href="#astronomer">Astronomer</a>
+</nav>
+
+<section id="about" class="card">
+    <h2>🔭 About Astronomy</h2>
+    <p>
+        Astronomy is the scientific study of celestial objects such as stars,
+        planets, moons, galaxies, and the universe as a whole.
+    </p>
+</section>
+
+<section id="planets" class="card">
+    <h2>🪐 Planets</h2>
+    <p>
+        Our solar system has eight planets including Mercury, Venus, Earth,
+        Mars, Jupiter, Saturn, Uranus, and Neptune.
+    </p>
+</section>
+
+<section id="stars" class="card">
+    <h2>⭐ Stars</h2>
+    <p>
+        Stars are massive glowing balls of gas. The Sun is the closest star to Earth.
+    </p>
+</section>
+
+<section id="astronomer" class="card">
+    <h2>👩‍🚀 Astronomer</h2>
+    <p>
+        An astronomer is a scientist who studies space, galaxies, planets,
+        and stars using telescopes and technology.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Astronomy World | Made with ❤️ using HTML</p>
+</footer>
+
+</body>
+</html>
